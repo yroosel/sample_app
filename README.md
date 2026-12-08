@@ -1,3 +1,3 @@
 # sample_app
-This simple sample app is a short python app that is offering one service via HTTP port 5050.
-It is important to make sure that a unique port  number is being used.
+This elementary sample application is a short Python program that provides a service (microservice) over HTTP using TCP port 5050.
+It is important to select a port number that is not already in use on the same IP address.
