@@ -49,7 +49,9 @@ curl http://localhost:5050
 wget -qO- http://localhost:5050
 ```
 
-Both commands send an HTTP GET request to the microservice and display the response in the terminal. By default, `curl` displays the response directly, whereas `wget` saves the response to a file. The options `-qO-` instruct `wget` to display the response directly without additional download messages.
+Both commands send an HTTP GET request to the microservice and display the response in the terminal. By default, `curl` displays the response directly, whereas `wget` saves the response to a file. The options `-qO-` instruct `wget` to display the response directly without additional download messages. 
+
+curl is generally more suitable for testing microservices and REST APIs, particularly when working with HTTP methods such as GET, POST, PUT, PATCH and DELETE, custom headers, authentication and JSON data.
 
 When accessing the service remotely, replace `localhost` with the IP address or hostname of the server hosting the application.
 
