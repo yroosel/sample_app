@@ -24,7 +24,7 @@ microweb_app/
 Before running the Python script, the necessary Python modules must be installed. In this example, Flask is the only external Python package required. The `datetime` module is part of the Python standard library.
 
 ```
-pip install flask
+python -m pip install flask
 ```
 
 ### **Python app**
